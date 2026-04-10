@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "988999572167",
+    "project_id": "rag-ai-e2cc8",
+    "storage_bucket": "rag-ai-e2cc8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:988999572167:android:21c94f8f5f39c113833ce2",
+        "android_client_info": {
+          "package_name": "com.example.rag_ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "988999572167-78g64n8j5slughra6mqroaonds4ma219.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.rag_ai",
+            "certificate_hash": "40e9a5a4c3cfce415dbe6b10b59aafb8ff13faab"
+          }
+        },
+        {
+          "client_id": "988999572167-ldu3hm8qqe7occu05if7heokmgt82j5k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzsDAwc4vYa0__96Wl1NSTMkqByy7xZTo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "988999572167-ldu3hm8qqe7occu05if7heokmgt82j5k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
